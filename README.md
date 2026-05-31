@@ -19,3 +19,5 @@ Built with an enterprise-first mindset to ensure data integrity, atomicity, and 
 ## 📊 How It Works (The Progress Pipeline)
 1. **Phase 1 (Semi-Automated / Current):** Cashiers or drivers log basic data via a simple UI form or text string. The backend triggers handle 100% of the parallel-market exchange math, ledger auditing, and storage.
 2. **Phase 2 (Fully Automated / Future):** External webhooks listen for incoming provider pings, verifying cryptographic signatures and updating regional store floats with zero human data-entry.
+
+Done by yours truly ahmad kawkab.
