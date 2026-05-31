@@ -1,0 +1,9 @@
+# Ignore frontend dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Ignore backend dependencies (adjust later depending on your backend language)
+backend/node_modules/
+backend/bin/
+backend/obj/
+.env
